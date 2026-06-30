@@ -1,0 +1,8 @@
+{
+  "name": "debt-record-form-netlify",
+  "version": "1.0.0",
+  "description": "แบบฟอร์มการบันทึกข้อมูล - Netlify Functions + Google Sheets",
+  "dependencies": {
+    "googleapis": "^140.0.0"
+  }
+}
